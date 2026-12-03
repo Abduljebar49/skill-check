@@ -1,0 +1,1 @@
+{ "name": "skill-check", "version": "1.0.0", "description": "See which Claude Code skills Claude can't really see: listing budget per model, and a SKILL.md linter", "main": "skill-check.js", "bin": { "skill-check": "skill-check.js" }, "scripts": { "test": "node --test test/*.test.js" }, "license": "MIT" }
